@@ -50,12 +50,12 @@ function drawStands(ctx, world, time) {
     for (let y = band.y0 + 8; y < band.y1; y += 13) {
       for (let x = 8; x < W - 6; x += 11) {
         const h = seatHash(x, y);
-        const bounce = excited > 0.5 && h > 0.45 ? Math.abs(Math.sin(time * 9 + h * 40)) * 4 : 0;
+        const bounce = excited > 0.5 && h > 0.45 ? Math.abs(Math.sin(time * 9 + h * 40)) * 5 : 0;
         ctx.fillStyle = shirtCols[Math.floor(h * shirtCols.length) % shirtCols.length];
         ctx.beginPath();
         ctx.arc(x + h * 4, y - bounce, 3.1, 0, Math.PI * 2);
         ctx.fill();
-        if (excited > 0.5 && h > 0.72) {
+        if (excited > 0.5 && h > 0.55) {
           ctx.strokeStyle = ctx.fillStyle;
           ctx.lineWidth = 1.6;
           ctx.beginPath();

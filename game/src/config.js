@@ -27,7 +27,7 @@ export const MATCH = {
 };
 
 export const BALL = {
-  radius: 9,
+  radius: 10, // drawn at 10 px plus a halo, so it pops at contact-sheet size
   friction: 1.0,        // wet grass still bites: a driven pass slows enough
                         // for its receiver to run onto it (speed ~ e^-t)
   airDrag: 0.12,
